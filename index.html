@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interval Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Setup Screen -->
+        <div id="setup-screen" class="screen active">
+            <h1>Interval Timer Setup</h1>
+            
+            <div class="controls-top">
+                <button id="btn-start-setup" class="btn primary">Start</button>
+            </div>
+
+            <div class="setup-container">
+                <div class="header-row">
+                    <h2>Intervals</h2>
+                    <button id="btn-add-interval" class="btn small">+ Add Interval</button>
+                </div>
+                
+                <div id="intervals-list">
+                    <!-- Interval items will be added here -->
+                </div>
+
+                <div class="rounds-container">
+                    <label>Rounds</label>
+                    <div class="number-control">
+                        <button id="btn-rounds-minus" class="btn icon">-</button>
+                        <span id="rounds-display">15</span>
+                        <button id="btn-rounds-plus" class="btn icon">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sound-toggle-container">
+                <label class="switch">
+                    <input type="checkbox" id="sound-toggle" checked>
+                    <span class="slider round"></span>
+                </label>
+                <span>Enable Sound</span>
+                
+                <select id="sound-type-select" class="btn small" style="margin-left: 10px;">
+                    <option value="sine">Soft Beep</option>
+                    <option value="square" selected>Loud Beep</option>
+                    <option value="sawtooth">Sharp Beep</option>
+                    <option value="triangle">Game Beep</option>
+                    <option value="arcade">Arcade</option>
+                    <option value="bell">Bell</option>
+                    <option value="laser">Laser</option>
+                </select>
+            </div>
+
+            <div style="margin-top: 20px;">
+                <button id="btn-reset-settings" class="btn small outline">Reset Settings</button>
+            </div>
+        </div>
+
+        <!-- Timer Screen -->
+        <div id="timer-screen" class="screen">
+            <h1 id="timer-interval-name">Rest</h1>
+            <div id="timer-display">0:09</div>
+            <div id="timer-rounds">ROUND 1/15</div>
+
+            <div class="timer-controls">
+                <button id="btn-pause-resume" class="btn outline">Pause</button>
+                <button id="btn-restart" class="btn outline">Restart</button>
+            </div>
+
+            <div class="sound-toggle-container">
+                <label class="switch">
+                    <input type="checkbox" id="sound-toggle-timer" checked>
+                    <span class="slider round"></span>
+                </label>
+                <span>Enable Sound</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
