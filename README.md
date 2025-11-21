@@ -32,16 +32,6 @@ A simple, customizable, and responsive web-based interval timer for your workout
     *   Use **Pause/Resume** to control the timer.
     *   Use **Restart** to go back to the beginning.
 
-## Running Locally
-
-To run this project on your local machine, simply clone the repository and open `index.html` in your web browser.
-
-```bash
-git clone https://github.com/yourusername/workouttimer.git
-cd workouttimer
-# Open index.html in your browser
-```
-
 ## Technologies Used
 
 *   HTML5
@@ -50,4 +40,5 @@ cd workouttimer
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source.
+
